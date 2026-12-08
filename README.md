@@ -1,5 +1,8 @@
 <h1 align="center">BlitzOS</h1>
 
+> [!WARNING]
+> **BlitzOS is deprecated and no longer maintained (2026-12-08).** This repository is archived and read-only. The code stays available under Apache-2.0, but there will be no further releases, fixes or support. Our current projects are listed at [blitz.dev](https://blitz.dev).
+
 <p align="center"><strong>Agents for the rest of the team</strong></p>
 
 <p align="center">
